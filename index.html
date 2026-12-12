@@ -23,11 +23,37 @@ main{max-width:1180px;margin:auto;padding:10px 20px 40px}.hero{border:1px solid 
 .tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 12px}.tab{white-space:nowrap;background:#0d2331}.tab.active{background:#287b7c;border-color:#65c9bf}
 .layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:14px}.panel{background:linear-gradient(180deg,#112a3b,#0d2231);border:1px solid var(--line);border-radius:18px;padding:16px;min-width:0}.panel h3{font-size:16px;margin:0 0 12px}.sub{font-size:12px;color:var(--muted);line-height:1.5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}.card{background:#153448;border:1px solid #2c5369;border-radius:15px;padding:12px;min-width:0}.card h4{margin:4px 0 5px;font-size:14px}.card p{margin:0 0 10px;color:#a9c3cd;font-size:11px;line-height:1.5}.art{height:92px;border-radius:12px;background:linear-gradient(145deg,#1c5266,#0c2639);display:grid;place-items:center;font-size:49px;margin-bottom:8px;position:relative;overflow:hidden}.art:before,.creature-art:before{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:#9be7e422;filter:blur(14px);top:-38px;right:-20px}.tag{display:inline-block;padding:3px 7px;border-radius:20px;background:#23495b;color:#a9e6e0;font-size:10px;margin:0 3px 4px 0}.bar{height:7px;background:#081923;border-radius:9px;overflow:hidden;margin:6px 0 9px}.bar span{display:block;height:100%;background:linear-gradient(90deg,#4caeaa,#9ce3cf);border-radius:9px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:10px 0}.stat{background:#0b202e;border-radius:10px;padding:8px}.stat small{display:block;color:var(--muted);font-size:10px}.stat b{font-size:14px}.feed{display:flex;flex-direction:column;gap:8px}.log{border-left:2px solid #4f9f9c;padding:5px 9px;color:#bdd2da;font-size:12px;line-height:1.45;background:#0b202d;border-radius:0 9px 9px 0}.log.good{border-color:var(--aqua)}.log.warn{border-color:var(--gold)}.log.bad{border-color:var(--red)}.creature{display:flex;gap:10px;align-items:center}.creature-art{width:68px;height:68px;flex:none;border-radius:14px;background:linear-gradient(145deg,#20566b,#0a2638);display:grid;place-items:center;font-size:36px;position:relative;overflow:hidden}.creature-info{flex:1;min-width:0}.creature-info b{font-size:13px}.creature-info small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.actions button{font-size:11px;padding:7px 9px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.section-head h3{margin:0}.mission{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px;background:#102a3a;border:1px solid #294e62;border-radius:12px;margin-bottom:8px}.mission b{font-size:12px}.mission small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.mission button{font-size:11px;padding:7px 9px;flex:none}.notice{padding:11px 12px;border-radius:12px;background:#19394a;border:1px solid #35647a;font-size:12px;line-height:1.5;color:#c8e0e5}.empty{text-align:center;padding:30px 12px;color:var(--muted);font-size:13px}.footer{text-align:center;color:#66899a;font-size:10px;margin-top:18px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.hero{padding:18px}.hero:after{right:-60px;opacity:.4}.panel{padding:13px}main{padding:8px 12px 30px}header{padding:18px 13px 10px}.resources{width:100%}.resource{flex:1;text-align:center}}
+
+.aqua-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tank-card{border:1px solid #326078;border-radius:16px;overflow:hidden;background:#102d40;cursor:pointer}
+.tank-card:active{transform:scale(.99)}
+.tank-art{height:145px;position:relative;overflow:hidden;background:linear-gradient(180deg,#123b57 0%,#0b2940 58%,#123b4b 100%)}
+.tank-art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 25% 25%,#70d9d533,transparent 35%),radial-gradient(ellipse at 75% 10%,#8cded522,transparent 28%)}
+.tank-glass{position:absolute;inset:9px;border:2px solid #76b9c577;border-radius:10px;box-shadow:inset 0 0 22px #69d4d422}
+.coral{position:absolute;bottom:9px;font-size:34px;filter:drop-shadow(0 0 7px #73d9d955)}
+.fish{position:absolute;font-size:25px;animation:swim 7s ease-in-out infinite alternate;filter:drop-shadow(0 0 5px #8ce5d866)}
+.fish.f2{top:55px;animation-delay:-2s;animation-duration:9s}
+.fish.f3{top:28px;animation-delay:-4s;animation-duration:11s}
+.bubble{position:absolute;bottom:12px;width:5px;height:5px;border:1px solid #b5f5f0aa;border-radius:50%;animation:bubble 5s linear infinite}
+.bubble.b2{left:70%;animation-delay:-2s}.bubble.b3{left:42%;animation-delay:-3.5s}
+@keyframes swim{from{left:12%;transform:translateY(0) scaleX(1)}to{left:72%;transform:translateY(-15px) scaleX(-1)}}
+@keyframes bubble{from{transform:translateY(0);opacity:0}20%{opacity:.8}to{transform:translateY(-115px);opacity:0}}
+.tank-meta{padding:11px}.tank-meta h4{margin:0 0 5px}.tank-meta p{margin:0;color:#a9c3cd;font-size:11px}
+.aqua-detail{border:1px solid #326078;border-radius:17px;overflow:hidden;background:#0a2638}
+.aqua-scene{height:clamp(230px,48vw,390px);position:relative;overflow:hidden;background:linear-gradient(180deg,#153e5b,#0b2b43 62%,#174453);border-bottom:2px solid #6cb8bc66}
+.aqua-scene:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 20%,#b2fff022,transparent 55%),linear-gradient(90deg,#061a2a55,transparent 18%,transparent 82%,#061a2a55)}
+.aqua-scene .fish{font-size:clamp(26px,5vw,42px)}
+.aqua-scene .coral{font-size:clamp(40px,8vw,65px);bottom:5px}
+.scene-title{position:absolute;top:14px;left:15px;z-index:2;background:#071d2bbd;padding:7px 10px;border-radius:10px;font-size:12px}
+.tank-controls{display:flex;gap:7px;flex-wrap:wrap;padding:12px}
+.tank-controls button{font-size:11px}
+@media(max-width:430px){.aqua-overview{grid-template-columns:1fr}.tank-art{height:155px}}
+
 </style>
 </head>
 <body>
 <header>
- <div class="brand"><small>ABYSSAL LIFE PROJECT · 01</small><h1>심해의 정원</h1><p>아무도 닿지 못한 바다 아래, 작은 생명들의 안식처를 만들다.</p></div>
+ <div class="brand"><small>ABYSSAL LIFE PROJECT · 02 AQUARIUM UPDATE</small><h1>심해의 정원</h1><p>아무도 닿지 못한 바다 아래, 작은 생명들의 안식처를 만들다.</p></div>
  <div class="resources" id="resources"></div>
 </header>
 <main>
@@ -72,8 +98,9 @@ function log(t,type=''){S.log.unshift(t);S.log=S.log.slice(0,8);if(type==='good'
 function money(n){return Math.floor(n).toLocaleString('ko-KR')+'G'}
 function owned(id){return S.facilities.includes(id)}
 function count(){return S.creatures.length}
-function tabs(){return [['home','연구소'],['creatures','생명체'],['rescue','구조 탐사'],['build','시설 건설'],['research','연구'],['missions','임무·기록']]}
+function tabs(){return [['home','연구소'],['aquarium','수족관'],['creatures','생명체'],['rescue','구조 탐사'],['build','시설 건설'],['research','연구'],['missions','임무·기록']]}
 function render(){
+ if(S.aquaDetail===undefined)S.aquaDetail=false;if(!S.selectedTank)S.selectedTank='glow';
  $('#resources').innerHTML=[['🪙','자금',money(S.money)],['🥣','먹이',S.food+'개'],['🧬','연구',S.research+'P'],['✦','평판',S.reputation]].map(x=>`<div class="resource">${x[0]} ${x[1]} <b>${x[2]}</b></div>`).join('');
  $('#dayline').textContent=`DAY ${S.day} · ${['심해 관측','생태 관리','새로운 발견','연구 기록'][S.day%4]}`;
  $('#tabs').innerHTML=tabs().map(([id,n])=>`<button class="tab ${S.tab===id?'active':''}" onclick="go('${id}')">${n}</button>`).join('');
@@ -84,10 +111,51 @@ function render(){
  ['깊은 곳의 노래','수조 어딘가에서 낮고 아름다운 진동이 울립니다. 오래된 무언가가 깨어나고 있는 걸까요?']
  ];
  let st=stories[Math.min(3,Math.floor((S.day-1)/5))];$('#headline').textContent=st[0];$('#story').textContent=st[1];
- if(S.tab==='home')home();if(S.tab==='creatures')creatures();if(S.tab==='rescue')rescue();if(S.tab==='build')build();if(S.tab==='research')research();if(S.tab==='missions')missionView();
+ if(S.tab==='home')home();if(S.tab==='aquarium')aquarium();if(S.tab==='creatures')creatures();if(S.tab==='rescue')rescue();if(S.tab==='build')build();if(S.tab==='research')research();if(S.tab==='missions')missionView();
  side();save();
 }
 function go(t){S.tab=t;render()}
+
+function aquarium(){
+ const tankDefs=[
+  {id:'glow',name:'제1 전시관 · 발광 해역',desc:'은은한 빛을 내는 생명체를 위한 기본 수조',emoji:'🪼',habitat:'발광 산호 · 잔잔한 해류',unlock:true},
+  {id:'garden',name:'제2 전시관 · 산호 정원',desc:'산호와 해초가 풍성한 따뜻한 생태 구역',emoji:'🪸',habitat:'산호숲 · 풍부한 식물',unlock:owned('garden')||S.creatures.length>=2},
+  {id:'abyss',name:'제3 전시관 · 푸른 심연',desc:'희귀한 심해 생명체를 위한 어두운 수조',emoji:'🌌',habitat:'심해 바위 · 은신처',unlock:owned('sanctuary')||S.creatures.some(c=>c.rarity!=='흔함')}
+ ];
+ const active=S.selectedTank||'glow';
+ if(S.aquaDetail){
+  const t=tankDefs.find(x=>x.id===active)||tankDefs[0];
+  const inhabitants=S.creatures.filter((c,i)=>c.tank===active || (!c.tank&&active==='glow'));
+  $('#mainpanel').innerHTML=`<div class="section-head"><h3>${t.name}</h3><button onclick="S.aquaDetail=false;render()">← 수족관 전체</button></div>
+  <div class="aqua-detail"><div class="aqua-scene"><div class="scene-title">${t.habitat}</div>
+  ${inhabitants.length?inhabitants.map((c,i)=>`<span class="fish" style="top:${25+(i%3)*19}%;animation-delay:-${i*1.7}s">${c.emoji}</span>`).join(''):'<div style="position:absolute;inset:0;display:grid;place-items:center;color:#a9c3cd;font-size:13px">아직 이 수조에는 생명체가 없어요</div>'}
+  <span class="coral" style="left:5%">🪸</span><span class="coral" style="left:27%">🌿</span><span class="coral" style="right:8%">🪸</span>
+  <i class="bubble" style="left:18%"></i><i class="bubble b2"></i><i class="bubble b3"></i></div>
+  <div style="padding:12px"><b>${inhabitants.length}마리 거주 중</b><p class="sub">${t.desc}</p><div class="actions"><button onclick="assignCreatures('${active}')">생명체 배치</button><button onclick="decorateTank()">장식 놓기</button><button onclick="feedTank('${active}')">수조 전체 먹이 주기</button></div></div></div>`;
+  return;
+ }
+ $('#mainpanel').innerHTML=`<div class="section-head"><h3>나만의 심해 수족관</h3><span class="tag">전시관 ${tankDefs.filter(t=>t.unlock).length}개 개방</span></div>
+ <p class="sub">전시관을 선택하면 수조 안을 가까이 관찰할 수 있어요. 생명체는 기본적으로 제1 전시관에 머뭅니다.</p>
+ <div class="aqua-overview">${tankDefs.map(t=>`<div class="tank-card" onclick="openTank('${t.id}')" style="${t.unlock?'':'opacity:.48'}"><div class="tank-art"><div class="tank-glass"></div><span class="fish" style="top:30px">${t.emoji}</span><span class="fish f2">${t.id==='garden'?'🐠':'🪼'}</span><span class="fish f3">${t.id==='abyss'?'🐙':'🐟'}</span><span class="coral" style="left:7%">🪸</span><span class="coral" style="right:9%">🌿</span><i class="bubble" style="left:25%"></i><i class="bubble b2"></i></div><div class="tank-meta"><h4>${t.name}</h4><p>${t.unlock?'입주 생명체 '+S.creatures.filter(c=>(c.tank||'glow')===t.id).length+'마리 · 눌러서 관찰':'🔒 시설 또는 생명체 조건으로 개방'}</p></div></div>`).join('')}</div>
+ <div class="notice" style="margin-top:12px">💡 수조 안의 생명체 움직임은 현재 시각적 프로토타입입니다. 다음 단계에서 네가 그린 원화와 개별 움직임을 연결할 수 있어요.</div>`;
+}
+function openTank(id){S.selectedTank=id;S.aquaDetail=true;render()}
+function assignCreatures(id){
+ if(!S.creatures.length){log('먼저 구조 탐사에서 생명체를 만나보세요.','warn');return}
+ const options=S.creatures.map((c,i)=>`${i+1}. ${c.name}`).join('\\n');
+ const answer=prompt('이 수조에 배치할 생명체 번호를 입력하세요.\\n'+options);
+ const i=Number(answer)-1;
+ if(Number.isInteger(i)&&S.creatures[i]){S.creatures[i].tank=id;log(S.creatures[i].name+'을(를) 해당 수조로 이동했습니다.','good');render()}
+}
+function decorateTank(){log('수조 장식 편집 기능은 다음 업데이트에서 확장할 예정입니다.','warn');alert('현재는 장식 미리보기 단계예요. 다음 버전에서 산호와 해초를 직접 배치할 수 있게 만들게요.')}
+function feedTank(id){
+ const residents=S.creatures.filter(c=>(c.tank||'glow')===id);
+ if(!residents.length){log('이 수조에는 아직 생명체가 없습니다.','warn');return render()}
+ if(S.food<residents.length){log('먹이가 부족합니다.','warn');return render()}
+ residents.forEach(c=>{S.food--;c.hunger=Math.max(0,c.hunger-30);c.health=Math.min(100,c.health+5)});
+ log('수조의 생명체 '+residents.length+'마리에게 먹이를 주었습니다.','good');render()
+}
+
 function home(){
  $('#mainpanel').innerHTML=`<div class="section-head"><h3>오늘의 연구소 현황</h3><button class="primary" onclick="nextDay()">하루 마감하기 →</button></div>
  <div class="stats"><div class="stat"><small>운영 일수</small><b>${S.day}일차</b></div><div class="stat"><small>생명체</small><b>${count()} / ${S.capacity}</b></div><div class="stat"><small>방문객</small><b>${S.visitors}명</b></div></div>
